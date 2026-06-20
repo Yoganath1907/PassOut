@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@mysten/sui.js": "^0.54.1",
+    "@mysten/wallet-kit": "^0.8.6",
+    "dotenv": "^16.5.0",
+    "jspdf": "^3.0.1",
+    "jsqr": "^1.4.0",
+    "qrcode": "^1.5.4"
+  }
+}

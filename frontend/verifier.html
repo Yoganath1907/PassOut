@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Verify Pass</title>
+  <script src="https://unpkg.com/html5-qrcode" defer></script>
+  <script defer src="./main/verifier.js"></script>
+  <link rel="stylesheet" href="./css/verifier.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+   <div class="header">
+    <h1 id="verifier-dash">Verifier Dashboard</h1>
+    <h3 id="subheading">Verify passes with a click</h3>
+  </div>
+  <div id="reader" style="display: none;"></div>
+  <button id="verify-btn" >Verify Pass</button>
+  <div id="popup" style="display: none;">
+  <div class="popup-box">
+    <p id="popup-message"></p>
+    <button onclick="hidePopup()">OK</button>
+  </div>
+  </div>
+  <div id="loading" style="display: none;">
+    <div class="loader"></div>
+  </div>
+
+</body>
+</html>
